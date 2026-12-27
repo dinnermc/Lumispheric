@@ -140,6 +140,10 @@ the HYG Database and is distributed under CC BY-SA 4.0. See
 [`stars-attribution.txt`](src/main/resources/assets/lumispheric/stars-attribution.txt)
 for its source and attribution.
 
+## AI Usage Disclosure
+
+The codebase for Lumispheric has been primarily developed and debugged using Large Language Models (LLMs), with human direction guiding the design, feature scope, and in-game testing. This note is included for transparency with players, modpack authors, and addon developers — if you run into bugs, edge cases, or compatibility issues, feedback and bug reports are always welcome.
+
 ## Bug reports and suggestions
 
 Please open a GitHub issue with your Minecraft and NeoForge versions, whether
